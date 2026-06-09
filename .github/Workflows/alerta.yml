@@ -19,7 +19,7 @@ jobs:
           node-version: '20'
 
       - name: Ejecutar programa
-        run: node index.js
+        run: node hola.js
 
       - name: Enviar alerta a ntfy
         run: |
